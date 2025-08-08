@@ -17,7 +17,7 @@ function App() {
     <div className="App">
       <Navbar bg="dark" data-bs-theme="dark">
         <Container>
-          <Navbar.Brand href="/">Navbar</Navbar.Brand>
+          <Navbar.Brand href="/">home</Navbar.Brand>
           <Nav className="me-auto">
             {/* <Nav.Link href="/about">about</Nav.Link> */}
             {/* <Nav.Link onClick={() => { navigate('-1') }} >뒤로가기</Nav.Link> */}
